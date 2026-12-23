@@ -1,0 +1,54 @@
+Kennedy Bookshelf • Story voice
+Synthetic British English read-along using the Piper en_GB-cori-medium model by the Piper contributors. Source https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/cori/medium
+Split into blocks, with local text processing, word timing, rhythm and intonation adjustments for playback. No endorsement is implied.
+Training audio CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+# Model card for cori (medium)
+
+* Language: en_GB (English, Great Britain)
+* Speakers: 1
+* Quality: medium
+* Samplerate: 22,050Hz
+
+## Dataset
+
+* URL: https://www.openslr.org/109/
+* License: CC BY 4.0 (Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA Corporation)
+* Paper: Bakhturina, Lavrukhin, Ginsburg and Zhang, "Hi-Fi Multi-Speaker English TTS Dataset", Interspeech 2021, https://arxiv.org/abs/2104.01497
+
+The voice of Cori Samuel, a volunteer reader for LibriVox (https://librivox.org),
+whose public-domain audiobook recordings Hi-Fi TTS is built from (reader 92). This
+voice uses her recordings from the clean subset: 27.3 hours, resampled from 44.1kHz,
+with adjacent segments merged up to 12 seconds (35,146 -> 13,574 utterances).
+Thank you, Cori.
+
+## Training
+
+Finetuned for 150 epochs from the hifi_tts_92 base model (medium quality), which was
+trained on the same recordings, now phonemized as British English (`en-gb-x-rp`)
+instead of U.S. English. With MRD and SDP.
+
+This succeeds Bryce Beattie's earlier cori voice (`cori-med-640.ckpt`, trained from
+scratch on her LibriVox recordings; see https://brycebeattie.com/files/tts/).
+
+Requires Piper 1.5 or higher.
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
